@@ -149,7 +149,9 @@ ul {
   align-items: center;
 }
 
-.updates-banner p,span {
+.updates-banner a,span {
+  text-decoration: underline;
+
   color: white;
   letter-spacing: 0.3em;
   width: auto;
