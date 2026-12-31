@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html>
 
-{% if page.title %}
+{% if page and page.title %}
   {% set pre_title = page.title ~ " - " %}
 {% else %}
-  {% if section.title %}
+  {% if section and section.title %}
     {% set pre_title = section.title ~ " - " %}
   {% else %}
     {% set pre_title = "" %}
