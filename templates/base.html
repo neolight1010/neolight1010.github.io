@@ -1,15 +1,22 @@
 <!DOCTYPE html>
 <html>
 
+{% if page.title %}
+  {% set pre_title = page.title ~ " - " %}
+{% else %}
+  {% if section.title %}
+    {% set pre_title = section.title ~ " - " %}
+  {% else %}
+    {% set pre_title = "" %}
+  {% endif %}
+{% endif %}
+
+{% set title = pre_title ~ "neolight1010's website" %}
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>
-    {% if page.title %}{{ page.title }} - {% else %}
-      {% if section.title %}{{ section.title }} - {% else %}
-      {% endif %}
-    {% endif %}
-    neolight1010's website</title>
+  <title>{{ title }}</title>
   <link href="{{ get_url(path="style.css", cachebust=true) }}" rel="stylesheet" type="text/css" media="all">
 
   <!-- Web Awesome -->
@@ -24,6 +31,13 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="{{ title }}" />
+  <meta property="og:url" content="{{ current_url }}" />
+  <meta property="og:image" content="{{ get_url(path="maddie-square.jpg") }}" />
+  {% block opengraph %}
+  {% endblock opengraph %}
 </head>
 
 <body>
