@@ -159,25 +159,27 @@ blockquote {
   white-space: nowrap;
 }
 
-.updates-banner a,span {
-  text-decoration: underline;
+.updates-banner {
+  a,span {
+    text-decoration: underline;
 
-  color: white;
-  letter-spacing: 0.3em;
-  width: auto;
+    color: white;
+    letter-spacing: 0.3em;
+    width: auto;
 
-  font-family: Koho;
-  font-weight: 600;
-  font-size: small;
+    font-family: Koho;
+    font-weight: 600;
+    font-size: small;
+  }
+
+  p {
+    text-decoration: underline;
+  }
+
+  span {
+    animation: bounce 1.5s ease infinite;
+  }
 }
-.updates-banner p {
-  text-decoration: underline;
-}
-
-.updates-banner span {
-  animation: bounce 1.5s ease infinite;
-}
-
 .updates-banner > div {
   display: flex;
   flex-direction: row;

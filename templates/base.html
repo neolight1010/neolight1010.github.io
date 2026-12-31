@@ -18,6 +18,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title }}</title>
   <link href="{{ get_url(path="style.css", cachebust=true) }}" rel="stylesheet" type="text/css" media="all">
+  {% if page and page.extra?.custom_styles_path %}
+    <link href="{{ get_url(path=page.extra.custom_styles_path, cachebust=true) }}" rel="stylesheet" type="text/css" media="all">
+  {% else %}
+  {% endif %}
 
   <!-- Web Awesome -->
   <link rel="stylesheet" href="https://ka-f.webawesome.com/webawesome@3.8.0/styles/themes/default.css">

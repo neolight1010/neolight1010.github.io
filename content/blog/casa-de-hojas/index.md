@@ -2,7 +2,10 @@
 title = "Casa de Hojas - Reseña e interpretación"
 date = 2026-12-30
 
-extra = { opengraph_image_path = "@/blog/casa-de-hojas/maddie-casa-de-hojas-opengraph.jpeg" }
+extra = {
+  opengraph_image_path = "@/blog/casa-de-hojas/maddie-casa-de-hojas-opengraph.jpeg",
+  custom_styles_path = "@/blog/casa-de-hojas/style.css"
+}
 +++
 
 {% component resize_image_relative(path: string, scale: float, alt: string = "") -%}
@@ -11,7 +14,7 @@ extra = { opengraph_image_path = "@/blog/casa-de-hojas/maddie-casa-de-hojas-open
 <img src="{{ image.url }}" alt="{{alt}}" />
 {%- endcomponent %}
 
-Acabo de leer Casa de Hojas. Esta es mi reseña e interpretación.
+Acabo de leer <span class="casa">Casa</span> de Hojas. Esta es mi reseña e interpretación.
 
 Todas las referencias son a la edición en español de Duomo Ediciones, 2025.
 
@@ -19,7 +22,7 @@ Todas las referencias son a la edición en español de Duomo Ediciones, 2025.
 
 ## Reseña
 
-El tema del "laberinto" es uno importante en Casa de Hojas. Y el autor aprovecha el propio formato, la "presentación" del texto (disposición, fuente, color, decoraciones) para sumergir al lector en él. Las partes de exploración de la casa son el principal logro de esta técnica ingeniosa que va más allá de las técnicas literarias clásicas. También cambia de estilo de redacción según convenga: incluye el estilo (pseudo-)académico de Zampanò, el divagatorio y vulgar de Johnny, y la variedad de estilos de cada cita y autor ficticios.
+El tema del "laberinto" es uno importante en <span class="casa">Casa</span> de Hojas. Y el autor aprovecha el propio formato, la "presentación" del texto (disposición, fuente, color, decoraciones) para sumergir al lector en él. Las partes de exploración de la <span class="casa">casa</span> son el principal logro de esta técnica ingeniosa que va más allá de las técnicas literarias clásicas. También cambia de estilo de redacción según convenga: incluye el estilo (pseudo-)académico de Zampanò, el divagatorio y vulgar de Johnny, y la variedad de estilos de cada cita y autor ficticios.
 
 Pero el laberinto no se limita a su presentación; también expande en su "profundidad". Pues, la "ficción" es otro tema importante del libro. Nunca queda claro qué es "real" dentro la historia. La narrativa toma varios niveles de profundidad, o de ficción, dentro de sí misma. El Expediente Navidson es ficción en el mundo de Johnny Truant. Johnny Truant es ficción en el mundo del autor. Al mismo tiempo, Johnny cuenta múltiples historias y escribe varias notas y páginas de diario, cuyo nivel de ficción es incierto. Esto también habilita un aspecto que raramente se encuentra en otras obras: el "autoanálisis".
 
@@ -27,7 +30,7 @@ Pero el laberinto tampoco se limita a su presentación y profundidad; también e
 
 Pero todo esto no significa que la narrativa sea complicada (diferente de "compleja"). Las notas de Johnny interrumpen el texto de Zampanò en momentos exactos que evitan perder el hilo de la historia. La disposición de texto es entretenida y sumerge efectivamente al lector dentro del laberinto. Las divagaciones de Johnny, aunque ciertamente confusas, perfectamente expresan su estado mental. El único sitio donde se siente una ambigüedad narrativa *claramente notoria* es en el [capítulo XXI](#el-diario-de-johnny-o-el-capitulo-xxi). El mismo Johnny lo dice: "No tengo ni idea de cómo interpretar estas últimas páginas del diario". Y esta, obviamente, no es una equivocación de redacción: abre de forma intencional un amplio campo para [interpretación](#interpretacion).
 
-En fin, pienso que Casa de Hojas es una excelente ejecución de ideas que empujan el límite de la "escritura tradicional", convirtiéndose en un reto para el lector sin nunca cruzar la línea de lo "presuntuosamente confuso/complicado". Además, su contenido explora una amplia cantidad de temas científicos y filosóficos en suficiente detalle para cautivar a cada lector. En otras palabras, Casa de Hojas, al igual que la casa de Ash Tree Lane, cambia y se construye a sí misma, lo que la hace una obra especial y digna de su estatus y popularidad.
+En fin, pienso que <span class="casa">Casa</span> de Hojas es una excelente ejecución de ideas que empujan el límite de la "escritura tradicional", convirtiéndose en un reto para el lector sin nunca cruzar la línea de lo "presuntuosamente confuso/complicado". Además, su contenido explora una amplia cantidad de temas científicos y filosóficos en suficiente detalle para cautivar a cada lector. En otras palabras, <span class="casa">Casa</span> de Hojas, al igual que la <span class="casa">casa</span> de Ash Tree Lane, cambia y se construye a sí misma, lo que la hace una obra especial y digna de su estatus y popularidad.
 ## Interpretación
 
 Esta es mi primera interpretación del libro. Intencionalmente he evitado consumir material externo hasta escribirla. Cuando lo haga, y al releer el libro en el futuro, esta interpretación muy probablemente cambiarán. De momento, esto es lo que pienso.
@@ -45,7 +48,7 @@ Esta interpretación tiene problemas, obviamente, que por ahora dejo abiertos:
 
 ### La realidad del Navidson
 
-Igualmente, el libro sugiere que toda la historia de Navidson, es decir la Casa de Hojas en sí, es de autoría de Zampanò. Johnny intentó encontrar evidencia de los hechos en su realidad, pero no encuentra ni una pista positiva.
+Igualmente, el libro sugiere que toda la historia de Navidson, es decir la <span class="casa">Casa</span> de Hojas en sí, es de autoría de Zampanò. Johnny intentó encontrar evidencia de los hechos en su realidad, pero no encuentra ni una pista positiva.
 
 En este caso no tengo duda sobre esta interpretación, aunque es tentador buscar evidencia de lo contrario.
 
@@ -78,11 +81,11 @@ Johnny dice que su amigo doctor se la contó, pero sabemos que ese amigo no exis
 
 Esta es una pregunta sin resolver del libro. En mi interpretación, la matanza y violación fueron puras alucinaciones debido al deteriorado estado mental de Johnny. Pero no tengo evidencia de aquello, excepto que Johnny no haya sido encarcelado.
 
-### *Casa de Hojas*
+### *<span class="casa">Casa</span> de Hojas*
 
-El nombre del libro, "Casa de Hojas", es otro misterio. "Casa de Hojas" es el nombre del libro que quemó y leyó Navidson en la última exploración; es también el nombre del libro de Zampanò, arreglado por Johnny; y es también el nombre del libro de Mark Z. Danielewski en sí.
+El nombre del libro, "<span class="casa">Casa</span> de Hojas", es otro misterio. "<span class="casa">Casa</span> de Hojas" es el nombre del libro que quemó y leyó Navidson en la última exploración; es también el nombre del libro de Zampanò, arreglado por Johnny; y es también el nombre del libro de Mark Z. Danielewski en sí.
 
-Una de las interpretaciones diría que Navidson estaba leyendo "un Casa de Hojas" de otro autor, lo cual sería la explicación más simple. Zampanò/Johnny (ver último párrafo) simplemente copió ese nombre para su obra; aunque no hay ninguna referencia a ese "otro Casa de Hojas" dentro del texto.
+Una de las interpretaciones diría que Navidson estaba leyendo "un <span class="casa">Casa</span> de Hojas" de otro autor, lo cual sería la explicación más simple. Zampanò/Johnny (ver último párrafo) simplemente copió ese nombre para su obra; aunque no hay ninguna referencia a ese "otro <span class="casa">Casa</span> de Hojas" dentro del texto.
 
 Ahora, uno de los poemas del Apéndice I, página 563, menciona claramente el nombre del libro y el tema de las paredes cambiantes:
 
@@ -91,11 +94,11 @@ Ahora, uno de los poemas del Apéndice I, página 563, menciona claramente el no
 > los pensamientos que no paran de errar
 > igual que las paredes no paran de cambiar
 > y este gran mundo azul nuestro
-> parece una casa de hojas
+> parece una <span class="casa">casa</span> de hojas
 >
 > momentos antes del viento.
 
-La implicación es que Zampanò escribió este poema. Utilizo esta evidencia como la base de mi interpretación: Zampanò escribió este poema primero, e inspirado por él, desarrolla la idea del Expediente Navidson y la Casa de Hojas. Una conclusión bastante apresurada, pero es la única que pude conjeturar que conduzca a un razonable origen para el nombre del libro, por lo que me apego a ella.
+La implicación es que Zampanò escribió este poema. Utilizo esta evidencia como la base de mi interpretación: Zampanò escribió este poema primero, e inspirado por él, desarrolla la idea del Expediente Navidson y la <span class="casa">Casa</span> de Hojas. Una conclusión bastante apresurada, pero es la única que pude conjeturar que conduzca a un razonable origen para el nombre del libro, por lo que me apego a ella.
 
 Una observación que no sé interpretar de momento. En uno de los fragmentos, página 551, el segmento que se menciona el nombre del libro de Navidson, su título está en blanco; ¿significa esto que Johnny fue quien llenó el espacio y le dio nombre?
 
@@ -127,13 +130,13 @@ En una de las cartas de la mamá de Johnny, ella menciona que él viajaba por Eu
 
 El Collage también incluye una etiqueta de tinta Pelikan 4001. Pienso que el collage es una colección de pertenencias de Johnny.
 
-Mi interpretación sigue esta evidencia. Los "Poemas de Pelícano" fueron escritos por Johnny durante su tiempo en Europa. Johnny incluyó estos poemas como adición propia a Casa de Hojas, llenando el hueco de la referencia original e incompleta de Zampanò.
+Mi interpretación sigue esta evidencia. Los "Poemas de Pelícano" fueron escritos por Johnny durante su tiempo en Europa. Johnny incluyó estos poemas como adición propia a <span class="casa">Casa</span> de Hojas, llenando el hueco de la referencia original e incompleta de Zampanò.
 
 Esto implica que la obra no se mantuvo tan fiel al contenido original como esperaríamos.
 
 ### ¿Sobre qué trata el libro?
 
-Casa de Hojas es sobre una casa geométricamente imposible, que siempre cambia y que todo lo consume. También es sobre el amor, la culpa, la obsesión, la traición y la vida de hogar (los Navidson). También es sobre la salud mental, el duelo, el abuso, la adicción y lo banal (Johnny). Tal vez también sobre la soledad (Zampanò). Reducir el libro a una sola frase sería como reducir la casa a un simple edificio. Así como Johnny buscaba en él respuestas sobre su propia vida, pienso que cada lector encontrará también algo con qué identificarse.
+<span class="casa">Casa</span> de Hojas es sobre una <span class="casa">casa</span> geométricamente imposible, que siempre cambia y que todo lo consume. También es sobre el amor, la culpa, la obsesión, la traición y la vida de hogar (los Navidson). También es sobre la salud mental, el duelo, el abuso, la adicción y lo banal (Johnny). Tal vez también sobre la soledad (Zampanò). Reducir el libro a una sola frase sería como reducir la <span class="casa">casa</span> a un simple edificio. Así como Johnny buscaba en él respuestas sobre su propia vida, pienso que cada lector encontrará también algo con qué identificarse.
 ## Citas favoritas
 
 Sin un orden particular.
@@ -169,7 +172,7 @@ Sin un orden particular.
 >
 > p. 387
 
-> La vida es imposible. Y en eso consiste la lección de la casa, expresada con sílabas de silencio absoluto que resuenan en el interior de él como un eco tenue e incierto.
+> La vida es imposible. Y en eso consiste la lección de la <span class="casa">casa</span>, expresada con sílabas de silencio absoluto que resuenan en el interior de él como un eco tenue e incierto.
 >
 > p. 387
 
@@ -188,7 +191,7 @@ Sin un orden particular.
 
 > Seas quien seas, sal al atardecer,
 > sal de tu cuarto, que conoces al dedillo;
-> tu casa es la última antes de llegar al infinito
+> tu <span class="casa">casa</span> es la última antes de llegar al infinito
 > seas quien seas.
 >
 > p. 387, original de Rilke
@@ -202,7 +205,7 @@ Sin un orden particular.
 > los pensamientos que no paran de errar
 > igual que las paredes no paran de cambiar
 > y este gran mundo azul nuestro
-> parece una casa de hojas
+> parece una <span class="casa">casa</span> de hojas
 >
 > momentos antes del viento.
 >
