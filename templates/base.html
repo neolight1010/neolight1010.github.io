@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>neolight1010's website</title>
+  <title>{% if page.title %}{{ page.title }} - {% else %}{% endif %}neolight1010's website</title>
   <link href="{{ get_url(path="style.css", cachebust=true) }}" rel="stylesheet" type="text/css" media="all">
 
   <!-- Web Awesome -->
