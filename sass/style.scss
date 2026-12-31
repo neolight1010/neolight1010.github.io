@@ -164,6 +164,7 @@ ul {
 
   font-family: Koho;
   font-weight: 600;
+  font-size: small;
 }
 .updates-banner p {
   text-decoration: underline;
@@ -179,6 +180,10 @@ ul {
   gap: 1em;
 
   animation: 10s linear 0s infinite running banner-slide-in;
+
+  @include if-mobile() {
+    animation: none;
+  }
 }
 
 @keyframes banner-slide-in {
