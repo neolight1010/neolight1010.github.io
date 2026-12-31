@@ -35,7 +35,9 @@
   <!-- OpenGraph -->
   <meta property="og:title" content="{{ title }}" />
   <meta property="og:url" content="{{ current_url }}" />
-  <meta property="og:image" content="{{ get_url(path="maddie-square-opengraph.png") }}" />
+
+  {% set opengraph_image_path = page?.extra?.opengraph_image_path | default(value="maddie-square-opengraph.png") %}
+  <meta property="og:image" content="{{ get_url(path=opengraph_image_path) }}" />
   {% block opengraph %}
   {% endblock opengraph %}
 </head>

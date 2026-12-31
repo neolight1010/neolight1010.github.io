@@ -2,7 +2,7 @@
 title = "Casa de Hojas - Reseña e interpretación"
 date = 2026-12-30
 
-extra = { opengraph_image_url = "@/blog/casa-de-hojas/maddie-casa-de-hojas-opengraph.jpeg" }
+extra = { opengraph_image_path = "@/blog/casa-de-hojas/maddie-casa-de-hojas-opengraph.jpeg" }
 +++
 
 {% component resize_image_relative(path: string, scale: float, alt: string = "") -%}
