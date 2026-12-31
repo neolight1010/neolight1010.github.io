@@ -1,11 +1,21 @@
 +++
 title = "Casa de Hojas - Reseña e interpretación"
 date = 2026-12-30
+
+extra = { opengraph_image_url = "my image" }
 +++
+
+{% component resize_image_relative(path: string, scale: float, alt: string = "") -%}
+{% set mdata = get_image_metadata(path=path) %}
+{% set image = resize_image(path=path, width=(mdata.width * scale)|round, op="fit_width") %}
+<img src="{{ image.url }}" alt="{{alt}}" />
+{%- endcomponent %}
 
 Acabo de leer Casa de Hojas. Esta es mi reseña e interpretación.
 
 Todas las referencias son a la edición en español de Duomo Ediciones, 2025.
+
+{{ <resize_image_relative path="@/blog/casa-de-hojas/maddie-casa-de-hojas.jpg" scale={0.117} alt="Maddie lee Casa de Hojas" /> }}
 
 ## Reseña
 
